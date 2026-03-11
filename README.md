@@ -45,7 +45,7 @@ Windowsで**複数の物理マウスごとにカーソル位置を記憶する**
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-repo>/multi-mouse-switcher.git
+git clone https://github.com/MasayukiTanaka0412/multi-mouse-switcher.git
 cd multi-mouse-switcher
 ```
 
@@ -65,7 +65,7 @@ Closing the window stops the program.
 リポジトリをクローンします。
 
 ```bash
-git clone https://github.com/<your-repo>/multi-mouse-switcher.git
+git clone https://github.com/MasayukiTanaka0412/multi-mouse-switcher.git
 cd multi-mouse-switcher
 ```
 
@@ -333,3 +333,4 @@ requirements.txt
 MIT License
 
 Copyright (c) 2026 MASAYUKI TANAKA
+
